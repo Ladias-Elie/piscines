@@ -1,27 +1,13 @@
 {
-  "derniere_mise_a_jour": "2026-12-13T14:57:45+00:00",
+  "derniere_mise_a_jour": "2026-12-14T05:34:09+00:00",
   "piscines": {
     "CNTB": {
       "nom": "Centre Nautique T. Bertrand (CNTB)",
       "capacite_max": 2000,
-      "frequentation_reelle": 79,
-      "places_restantes": 1921,
-      "ouvert": true,
+      "frequentation_reelle": null,
+      "places_restantes": null,
+      "ouvert": false,
       "tendance": [
-        {
-          "jour": "2026-12-08",
-          "heure": "21:56",
-          "frequentation_reelle": 26,
-          "capacite_max": 2000,
-          "ouvert": true
-        },
-        {
-          "jour": "2026-12-09",
-          "heure": "06:32",
-          "frequentation_reelle": null,
-          "capacite_max": 2000,
-          "ouvert": false
-        },
         {
           "jour": "2026-12-09",
           "heure": "20:20",
@@ -63,6 +49,13 @@
           "frequentation_reelle": 79,
           "capacite_max": 2000,
           "ouvert": true
+        },
+        {
+          "jour": "2026-12-14",
+          "heure": "06:34",
+          "frequentation_reelle": null,
+          "capacite_max": 2000,
+          "ouvert": false
         }
       ],
       "moyenne_jour": [
@@ -168,8 +161,8 @@
         },
         {
           "heure": "15:45",
-          "frequentation_moyenne": 211,
-          "nb_jours": 32
+          "frequentation_moyenne": 207,
+          "nb_jours": 33
         },
         {
           "heure": "16:00",
@@ -336,24 +329,10 @@
     "Vaise": {
       "nom": "Piscine de Vaise",
       "capacite_max": 1100,
-      "frequentation_reelle": 13,
-      "places_restantes": 1087,
-      "ouvert": true,
+      "frequentation_reelle": null,
+      "places_restantes": null,
+      "ouvert": false,
       "tendance": [
-        {
-          "jour": "2026-12-08",
-          "heure": "21:56",
-          "frequentation_reelle": 46,
-          "capacite_max": 1100,
-          "ouvert": true
-        },
-        {
-          "jour": "2026-12-09",
-          "heure": "06:32",
-          "frequentation_reelle": null,
-          "capacite_max": 1100,
-          "ouvert": false
-        },
         {
           "jour": "2026-12-09",
           "heure": "20:20",
@@ -395,6 +374,13 @@
           "frequentation_reelle": 13,
           "capacite_max": 1100,
           "ouvert": true
+        },
+        {
+          "jour": "2026-12-14",
+          "heure": "06:34",
+          "frequentation_reelle": null,
+          "capacite_max": 1100,
+          "ouvert": false
         }
       ],
       "moyenne_jour": [
@@ -493,20 +479,6 @@
       "ouvert": false,
       "tendance": [
         {
-          "jour": "2026-12-08",
-          "heure": "21:56",
-          "frequentation_reelle": null,
-          "capacite_max": 600,
-          "ouvert": false
-        },
-        {
-          "jour": "2026-12-09",
-          "heure": "06:32",
-          "frequentation_reelle": null,
-          "capacite_max": 600,
-          "ouvert": false
-        },
-        {
           "jour": "2026-12-09",
           "heure": "20:20",
           "frequentation_reelle": null,
@@ -544,6 +516,13 @@
         {
           "jour": "2026-12-13",
           "heure": "15:57",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-14",
+          "heure": "06:34",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
@@ -835,20 +814,6 @@
       "ouvert": false,
       "tendance": [
         {
-          "jour": "2026-12-08",
-          "heure": "21:56",
-          "frequentation_reelle": null,
-          "capacite_max": 600,
-          "ouvert": false
-        },
-        {
-          "jour": "2026-12-09",
-          "heure": "06:32",
-          "frequentation_reelle": null,
-          "capacite_max": 600,
-          "ouvert": false
-        },
-        {
           "jour": "2026-12-09",
           "heure": "20:20",
           "frequentation_reelle": null,
@@ -886,6 +851,13 @@
         {
           "jour": "2026-12-13",
           "heure": "15:57",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-14",
+          "heure": "06:34",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
