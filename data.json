@@ -1,5 +1,5 @@
 {
-  "derniere_mise_a_jour": "2026-12-18T01:42:52+00:00",
+  "derniere_mise_a_jour": "2026-12-18T07:19:30+00:00",
   "piscines": {
     "CNTB": {
       "nom": "Centre Nautique T. Bertrand (CNTB)",
@@ -74,6 +74,13 @@
         {
           "jour": "2026-12-18",
           "heure": "02:42",
+          "frequentation_reelle": null,
+          "capacite_max": 2000,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-18",
+          "heure": "08:19",
           "frequentation_reelle": null,
           "capacite_max": 2000,
           "ouvert": false
@@ -350,9 +357,9 @@
     "Vaise": {
       "nom": "Piscine de Vaise",
       "capacite_max": 1100,
-      "frequentation_reelle": null,
-      "places_restantes": null,
-      "ouvert": false,
+      "frequentation_reelle": 12,
+      "places_restantes": 1088,
+      "ouvert": true,
       "tendance": [
         {
           "jour": "2026-12-13",
@@ -423,6 +430,13 @@
           "frequentation_reelle": null,
           "capacite_max": 1100,
           "ouvert": false
+        },
+        {
+          "jour": "2026-12-18",
+          "heure": "08:19",
+          "frequentation_reelle": 12,
+          "capacite_max": 1100,
+          "ouvert": true
         }
       ],
       "moyenne_jour": [
@@ -616,6 +630,13 @@
         {
           "jour": "2026-12-18",
           "heure": "02:42",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-18",
+          "heure": "08:19",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
@@ -972,6 +993,13 @@
         {
           "jour": "2026-12-18",
           "heure": "02:42",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-18",
+          "heure": "08:19",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
