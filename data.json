@@ -1,5 +1,5 @@
 {
-  "derniere_mise_a_jour": "2026-12-19T23:25:12+00:00",
+  "derniere_mise_a_jour": "2026-12-20T02:16:57+00:00",
   "piscines": {
     "CNTB": {
       "nom": "Centre Nautique T. Bertrand (CNTB)",
@@ -95,6 +95,13 @@
         {
           "jour": "2026-12-20",
           "heure": "00:25",
+          "frequentation_reelle": null,
+          "capacite_max": 2000,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-20",
+          "heure": "03:16",
           "frequentation_reelle": null,
           "capacite_max": 2000,
           "ouvert": false
@@ -465,6 +472,13 @@
           "frequentation_reelle": null,
           "capacite_max": 1100,
           "ouvert": false
+        },
+        {
+          "jour": "2026-12-20",
+          "heure": "03:16",
+          "frequentation_reelle": null,
+          "capacite_max": 1100,
+          "ouvert": false
         }
       ],
       "moyenne_jour": [
@@ -679,6 +693,13 @@
         {
           "jour": "2026-12-20",
           "heure": "00:25",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-20",
+          "heure": "03:16",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
@@ -1056,6 +1077,13 @@
         {
           "jour": "2026-12-20",
           "heure": "00:25",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-20",
+          "heure": "03:16",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
