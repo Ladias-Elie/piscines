@@ -1,5 +1,5 @@
 {
-  "derniere_mise_a_jour": "2026-12-29T15:59:17+00:00",
+  "derniere_mise_a_jour": "2026-12-29T22:08:16+00:00",
   "piscines": {
     "CNTB": {
       "nom": "Centre Nautique T. Bertrand (CNTB)",
@@ -8,20 +8,6 @@
       "places_restantes": null,
       "ouvert": false,
       "tendance": [
-        {
-          "jour": "2026-12-24",
-          "heure": "17:48",
-          "frequentation_reelle": null,
-          "capacite_max": 2000,
-          "ouvert": false
-        },
-        {
-          "jour": "2026-12-24",
-          "heure": "22:39",
-          "frequentation_reelle": null,
-          "capacite_max": 2000,
-          "ouvert": false
-        },
         {
           "jour": "2026-12-25",
           "heure": "02:55",
@@ -137,6 +123,13 @@
         {
           "jour": "2026-12-29",
           "heure": "16:59",
+          "frequentation_reelle": null,
+          "capacite_max": 2000,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-29",
+          "heure": "23:08",
           "frequentation_reelle": null,
           "capacite_max": 2000,
           "ouvert": false
@@ -413,24 +406,10 @@
     "Vaise": {
       "nom": "Piscine de Vaise",
       "capacite_max": 1100,
-      "frequentation_reelle": 106,
-      "places_restantes": 994,
+      "frequentation_reelle": 5,
+      "places_restantes": 1095,
       "ouvert": true,
       "tendance": [
-        {
-          "jour": "2026-12-24",
-          "heure": "17:48",
-          "frequentation_reelle": null,
-          "capacite_max": 1100,
-          "ouvert": false
-        },
-        {
-          "jour": "2026-12-24",
-          "heure": "22:39",
-          "frequentation_reelle": null,
-          "capacite_max": 1100,
-          "ouvert": false
-        },
         {
           "jour": "2026-12-25",
           "heure": "02:55",
@@ -547,6 +526,13 @@
           "jour": "2026-12-29",
           "heure": "16:59",
           "frequentation_reelle": 106,
+          "capacite_max": 1100,
+          "ouvert": true
+        },
+        {
+          "jour": "2026-12-29",
+          "heure": "23:08",
+          "frequentation_reelle": 5,
           "capacite_max": 1100,
           "ouvert": true
         }
@@ -677,20 +663,6 @@
       "ouvert": false,
       "tendance": [
         {
-          "jour": "2026-12-24",
-          "heure": "17:48",
-          "frequentation_reelle": null,
-          "capacite_max": 600,
-          "ouvert": false
-        },
-        {
-          "jour": "2026-12-24",
-          "heure": "22:39",
-          "frequentation_reelle": null,
-          "capacite_max": 600,
-          "ouvert": false
-        },
-        {
           "jour": "2026-12-25",
           "heure": "02:55",
           "frequentation_reelle": null,
@@ -805,6 +777,13 @@
         {
           "jour": "2026-12-29",
           "heure": "16:59",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-29",
+          "heure": "23:08",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
@@ -1096,20 +1075,6 @@
       "ouvert": false,
       "tendance": [
         {
-          "jour": "2026-12-24",
-          "heure": "17:48",
-          "frequentation_reelle": null,
-          "capacite_max": 600,
-          "ouvert": false
-        },
-        {
-          "jour": "2026-12-24",
-          "heure": "22:39",
-          "frequentation_reelle": null,
-          "capacite_max": 600,
-          "ouvert": false
-        },
-        {
           "jour": "2026-12-25",
           "heure": "02:55",
           "frequentation_reelle": null,
@@ -1224,6 +1189,13 @@
         {
           "jour": "2026-12-29",
           "heure": "16:59",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-29",
+          "heure": "23:08",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
