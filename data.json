@@ -1,5 +1,5 @@
 {
-  "derniere_mise_a_jour": "2026-12-30T02:46:55+00:00",
+  "derniere_mise_a_jour": "2026-12-30T09:57:21+00:00",
   "piscines": {
     "CNTB": {
       "nom": "Centre Nautique T. Bertrand (CNTB)",
@@ -130,6 +130,13 @@
         {
           "jour": "2026-12-30",
           "heure": "03:46",
+          "frequentation_reelle": null,
+          "capacite_max": 2000,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-30",
+          "heure": "10:57",
           "frequentation_reelle": null,
           "capacite_max": 2000,
           "ouvert": false
@@ -406,9 +413,9 @@
     "Vaise": {
       "nom": "Piscine de Vaise",
       "capacite_max": 1100,
-      "frequentation_reelle": null,
-      "places_restantes": null,
-      "ouvert": false,
+      "frequentation_reelle": 51,
+      "places_restantes": 1049,
+      "ouvert": true,
       "tendance": [
         {
           "jour": "2026-12-25",
@@ -535,6 +542,13 @@
           "frequentation_reelle": null,
           "capacite_max": 1100,
           "ouvert": false
+        },
+        {
+          "jour": "2026-12-30",
+          "heure": "10:57",
+          "frequentation_reelle": 51,
+          "capacite_max": 1100,
+          "ouvert": true
         }
       ],
       "moyenne_jour": [
@@ -784,6 +798,13 @@
         {
           "jour": "2026-12-30",
           "heure": "03:46",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-30",
+          "heure": "10:57",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
@@ -1196,6 +1217,13 @@
         {
           "jour": "2026-12-30",
           "heure": "03:46",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-30",
+          "heure": "10:57",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
