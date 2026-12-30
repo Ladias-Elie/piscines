@@ -1,5 +1,5 @@
 {
-  "derniere_mise_a_jour": "2026-12-30T09:57:21+00:00",
+  "derniere_mise_a_jour": "2026-12-30T17:35:59+00:00",
   "piscines": {
     "CNTB": {
       "nom": "Centre Nautique T. Bertrand (CNTB)",
@@ -137,6 +137,13 @@
         {
           "jour": "2026-12-30",
           "heure": "10:57",
+          "frequentation_reelle": null,
+          "capacite_max": 2000,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-30",
+          "heure": "18:35",
           "frequentation_reelle": null,
           "capacite_max": 2000,
           "ouvert": false
@@ -413,8 +420,8 @@
     "Vaise": {
       "nom": "Piscine de Vaise",
       "capacite_max": 1100,
-      "frequentation_reelle": 51,
-      "places_restantes": 1049,
+      "frequentation_reelle": 67,
+      "places_restantes": 1033,
       "ouvert": true,
       "tendance": [
         {
@@ -549,6 +556,13 @@
           "frequentation_reelle": 51,
           "capacite_max": 1100,
           "ouvert": true
+        },
+        {
+          "jour": "2026-12-30",
+          "heure": "18:35",
+          "frequentation_reelle": 67,
+          "capacite_max": 1100,
+          "ouvert": true
         }
       ],
       "moyenne_jour": [
@@ -564,8 +578,8 @@
         },
         {
           "heure": "10:45",
-          "frequentation_moyenne": 59,
-          "nb_jours": 4
+          "frequentation_moyenne": 57,
+          "nb_jours": 5
         },
         {
           "heure": "11:00",
@@ -805,6 +819,13 @@
         {
           "jour": "2026-12-30",
           "heure": "10:57",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-30",
+          "heure": "18:35",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
@@ -1224,6 +1245,13 @@
         {
           "jour": "2026-12-30",
           "heure": "10:57",
+          "frequentation_reelle": null,
+          "capacite_max": 600,
+          "ouvert": false
+        },
+        {
+          "jour": "2026-12-30",
+          "heure": "18:35",
           "frequentation_reelle": null,
           "capacite_max": 600,
           "ouvert": false
